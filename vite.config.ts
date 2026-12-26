@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: process.env.BASE_PATH ?? '/curriculens/',
+  base: process.env.BASE_PATH ?? (process.env.VERCEL ? '/' : '/curriculens/'),
   plugins: [react(), tailwindcss()],
   build: { chunkSizeWarningLimit: 1500 },
 })
