@@ -32,7 +32,7 @@ export function SkillTable({ a, selected, onSelect }: { a: Analysis; selected: s
       </div>
       {rows.length === 0 ? <div className="mt-3"><Empty title="No skills match these filters"><button className="btn" onClick={() => { setQ(''); setStatus('all'); setWeight('all') }}>Clear filters</button></Empty></div> : (
         <table className="tbl mt-3">
-          <thead><tr>{th('skill', 'Skill')}{th('weight', 'Importance')}{th('depth', 'Status')}<th className="hidden md:table-cell">Course evidence</th></tr></thead>
+          <thead><tr>{th('skill', 'Skill')}{th('weight', 'Need')}{th('depth', 'Status')}<th className="hidden md:table-cell">Course evidence</th></tr></thead>
           <tbody>{rows.map((r) => (
             <tr key={r.skillId} className={selected === r.skillId ? 'bg-teal-50' : 'hover:bg-slate-50'}>
               <td><button className="link text-left" aria-pressed={selected === r.skillId} onClick={() => onSelect(r.skillId)}>{skillName(r.skillId)}</button></td>

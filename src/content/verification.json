@@ -1,1 +1,384 @@
-{ "target": null, "startedAt": null, "claims": [], "checks": [] }
+{
+  "target": "http://localhost:4173/curriculens/",
+  "environment": "local production build, not the public site",
+  "startedAt": "2026-12-26T12:11:53.414Z",
+  "claims": [
+    {
+      "id": "F1",
+      "status": "Working",
+      "detail": "Skills listed with course code, CLO sentence, Bloom verb and depth",
+      "time": "2026-12-26T12:11:54.758Z"
+    },
+    {
+      "id": "F2",
+      "status": "Working",
+      "detail": "Sample job gives 12 skills in two groups; a pasted job gives 3, with Java excluded",
+      "time": "2026-12-26T12:11:56.220Z"
+    },
+    {
+      "id": "F3",
+      "status": "Working",
+      "detail": "12 / 20 x 100 = 60, with 12 weights, depths and rule IDs",
+      "time": "2026-12-26T12:11:54.888Z"
+    },
+    {
+      "id": "F4",
+      "status": "Working",
+      "detail": "Job sentence and CSE311-1 shown together, Introduced because of the verb \"describe\"",
+      "time": "2026-12-26T12:11:55.021Z"
+    },
+    {
+      "id": "F5",
+      "status": "Working",
+      "detail": "Score 60 to 65, 75 and 80, change type Minor, Undo returns to 75 and then 60",
+      "time": "2026-12-26T12:11:55.483Z"
+    },
+    {
+      "id": "F6",
+      "status": "Working",
+      "detail": "Live model suggested CSE305-1, similarity 0.74; score 60 before Accept and 65 after. Hosts: huggingface.co, us.aws.cdn.hf.co, cdn.jsdelivr.net",
+      "time": "2026-12-26T12:12:01.807Z"
+    },
+    {
+      "id": "F7",
+      "status": "Working",
+      "detail": "Student 05 for the DevOps job: readiness 21, 4 top gaps, 4 weeks, 4 projects",
+      "time": "2026-12-26T12:11:55.862Z"
+    },
+    {
+      "id": "F8",
+      "status": "Working",
+      "detail": "Job scores, common gaps and student readiness change with the programme",
+      "time": "2026-12-26T12:11:56.021Z"
+    },
+    {
+      "id": "F9",
+      "status": "Working",
+      "detail": "New entry with time, role, action, rule, input summary and result",
+      "time": "2026-12-26T12:11:56.418Z"
+    },
+    {
+      "id": "F10",
+      "status": "Working",
+      "detail": "Downloaded curriculens-export-2026-12-26.json, then an empty workspace with \"Load sample\"",
+      "time": "2026-12-26T12:11:56.924Z"
+    }
+  ],
+  "checks": [
+    {
+      "group": "Accessibility",
+      "name": "Role switch disables actions",
+      "result": "Pass",
+      "detail": "Viewer cannot search, apply or approve",
+      "time": "2026-12-26T12:12:06.150Z"
+    },
+    {
+      "group": "Accessibility",
+      "name": "Decks work with arrow keys",
+      "result": "Pass",
+      "detail": "8 slides, arrow keys and Home work",
+      "time": "2026-12-26T12:12:06.197Z"
+    },
+    {
+      "group": "AI quality check",
+      "name": "Live run on 18 cases",
+      "result": "Pass",
+      "detail": "The check runs live and lists 18 cases with separate expected, actual, similarity and result columns",
+      "time": "2026-12-26T12:12:12.210Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F1",
+      "result": "Pass",
+      "detail": "Skills listed with course code, CLO sentence, Bloom verb and depth",
+      "time": "2026-12-26T12:11:54.758Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F3",
+      "result": "Pass",
+      "detail": "12 / 20 x 100 = 60, with 12 weights, depths and rule IDs",
+      "time": "2026-12-26T12:11:54.888Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F4",
+      "result": "Pass",
+      "detail": "Job sentence and CSE311-1 shown together, Introduced because of the verb \"describe\"",
+      "time": "2026-12-26T12:11:55.021Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F5",
+      "result": "Pass",
+      "detail": "Score 60 to 65, 75 and 80, change type Minor, Undo returns to 75 and then 60",
+      "time": "2026-12-26T12:11:55.483Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F7",
+      "result": "Pass",
+      "detail": "Student 05 for the DevOps job: readiness 21, 4 top gaps, 4 weeks, 4 projects",
+      "time": "2026-12-26T12:11:55.862Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F8",
+      "result": "Pass",
+      "detail": "Job scores, common gaps and student readiness change with the programme",
+      "time": "2026-12-26T12:11:56.021Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F2",
+      "result": "Pass",
+      "detail": "Sample job gives 12 skills in two groups; a pasted job gives 3, with Java excluded",
+      "time": "2026-12-26T12:11:56.220Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F9",
+      "result": "Pass",
+      "detail": "New entry with time, role, action, rule, input summary and result",
+      "time": "2026-12-26T12:11:56.418Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F10",
+      "result": "Pass",
+      "detail": "Downloaded curriculens-export-2026-12-26.json, then an empty workspace with \"Load sample\"",
+      "time": "2026-12-26T12:11:56.924Z"
+    },
+    {
+      "group": "Feature claims",
+      "name": "F6",
+      "result": "Pass",
+      "detail": "Live model suggested CSE305-1, similarity 0.74; score 60 before Accept and 65 after. Hosts: huggingface.co, us.aws.cdn.hf.co, cdn.jsdelivr.net",
+      "time": "2026-12-26T12:12:01.807Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:11:57.078Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/app",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:11:57.821Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/features",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:11:58.643Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/demo-user",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:11:58.899Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/demo-admin",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:11:59.709Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/admin",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:00.599Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/data",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:01.190Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/security",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:01.896Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/architecture",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:02.532Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/presentation",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:02.750Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/pitchdeck",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:03.335Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/audit",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:03.636Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/prompt",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:04.317Z"
+    },
+    {
+      "group": "Phone width, 375px",
+      "name": "/launch",
+      "result": "Pass",
+      "detail": "No sideways scrolling",
+      "time": "2026-12-26T12:12:04.667Z"
+    },
+    {
+      "group": "Privacy",
+      "name": "Pasted markup is shown as text",
+      "result": "Pass",
+      "detail": "Markup not executed, and an instruction inside the text had no effect",
+      "time": "2026-12-26T12:12:06.403Z"
+    },
+    {
+      "group": "Privacy",
+      "name": "Demo links leave saved work alone",
+      "result": "Pass",
+      "detail": "Demo delete left saved work unchanged; real delete removed only CurricuLens keys",
+      "time": "2026-12-26T12:12:07.786Z"
+    },
+    {
+      "group": "Resilience",
+      "name": "Unknown address shows the Not found page",
+      "result": "Pass",
+      "detail": "In-app Not found page shown",
+      "time": "2026-12-26T12:12:05.168Z"
+    },
+    {
+      "group": "Resilience",
+      "name": "App works with the AI model blocked",
+      "result": "Pass",
+      "detail": "Fallback message and Retry shown, no Accept offered, score stays 60",
+      "time": "2026-12-26T12:12:05.711Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/",
+      "result": "Pass",
+      "detail": "HTTP 200, \"See which job skills your curriculum misses, and prove it.\", no console errors, no outside requests",
+      "time": "2026-12-26T12:11:57.672Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/app",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Curriculum and job alignment\", no console errors, no outside requests",
+      "time": "2026-12-26T12:11:57.918Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/features",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Ten features you can check yourself\", no console errors, no outside requests",
+      "time": "2026-12-26T12:11:58.755Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/demo-user",
+      "result": "Pass",
+      "detail": "HTTP 200, \"What should I learn next?\", no console errors, no outside requests",
+      "time": "2026-12-26T12:11:59.507Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/demo-admin",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Department overview\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:00.264Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/admin",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Administration\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:00.678Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/data",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Data\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:01.639Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/security",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Security, privacy and responsible AI\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:02.405Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/architecture",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Architecture\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:02.660Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/presentation",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Presentation\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:03.459Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/pitchdeck",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Pitch deck\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:03.831Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/audit",
+      "result": "Pass",
+      "detail": "HTTP 200, \"Audit and tests\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:04.247Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/prompt",
+      "result": "Pass",
+      "detail": "HTTP 200, \"The build prompt\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:04.824Z"
+    },
+    {
+      "group": "Routes, direct link and refresh",
+      "name": "/launch",
+      "result": "Pass",
+      "detail": "HTTP 200, \"See which job skills your curriculum misses, and prove it.\", no console errors, no outside requests",
+      "time": "2026-12-26T12:12:05.142Z"
+    }
+  ]
+}

@@ -101,7 +101,7 @@ export default function AppPage() {
             <div id="skills" className="grid scroll-mt-20 items-start gap-5 lg:grid-cols-[minmax(0,1fr)_22rem]">
               <section className="card min-w-0">
                 <div role="tablist" aria-label="Results" className="mb-4 flex flex-wrap gap-1 border-b border-slate-200">
-                  {tabs.map(([t, label]) => <button key={t} role="tab" id={`tab-${t}`} aria-selected={tab === t} aria-controls="results-panel" className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${tab === t ? 'border-teal-700 text-teal-900' : 'border-transparent text-slate-600 hover:text-slate-900'}`} onClick={() => setTab(t)}>{label}</button>)}
+                  {tabs.map(([t, label]) => <button key={t} role="tab" id={`tab-${t}`} aria-selected={tab === t} aria-controls="results-panel" className={`-mb-px border-b-2 px-2 py-2 text-sm sm:px-3 font-medium ${tab === t ? 'border-teal-700 text-teal-900' : 'border-transparent text-slate-600 hover:text-slate-900'}`} onClick={() => setTab(t)}>{label}</button>)}
                 </div>
                 <div id="results-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
                   {tab === 'gaps' ? (analysis.rows.length ? <SkillTable a={analysis} selected={selected} onSelect={choose} /> : <p className="text-sm text-slate-600">No job skills to compare yet.</p>) : tab === 'curriculum' ? <CurriculumTable a={analysis} /> : <JobTable a={analysis} />}
