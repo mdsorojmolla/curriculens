@@ -84,7 +84,7 @@ export function EvidencePanel({ a, row }: { a: Analysis; row: Row | null }) {
   const skill = skillById(row.skillId)
   return (
     <div className="card space-y-4" data-testid="evidence">
-      <div><h2>{skill?.name}</h2><p className="text-sm text-slate-600">{skill?.description}</p></div>
+      <div><h2>{skill?.name}</h2><p className="text-sm text-slate-600 first-letter:uppercase">{skill?.description}</p></div>
       <p><StatusBadge status={row.status} ai={!!row.viaMatch} /></p>
       <div><h3 className="text-sm">What the job says</h3><ul className="mt-1 space-y-2 text-sm">{row.jobEvidence.map((e) => <li key={e.id} className="border-l-2 border-slate-300 pl-3"><Quote e={e} /><span className="block text-slate-600">{a.job?.employer}, {e.weight === 2 ? 'required, weight 2' : 'preferred, weight 1'}{e.assumed ? ', assumed' : ''} <Rules ids={['R4']} /></span></li>)}</ul></div>
       <div><h3 className="text-sm">What the curriculum says</h3>

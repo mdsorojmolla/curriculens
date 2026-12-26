@@ -13,7 +13,7 @@ export default function Features() {
   return (
     <div className="mx-auto max-w-4xl">
       <h1>Ten features you can check yourself</h1>
-      <p className="mt-2 max-w-prose text-slate-700">Each link opens a fresh copy of the sample data, so the features work alone and in any order. Status comes from the last browser test{VERIFICATION.startedAt ? `, run ${new Date(VERIFICATION.startedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}` : ''}.</p>
+      <p className="mt-2 max-w-prose text-slate-700">Each link opens a fresh copy of the sample data, so the features work alone and in any order. Status comes from the last browser test{VERIFICATION.startedAt ? `, run ${new Date(VERIFICATION.startedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })} on the ${VERIFICATION.environment}` : ''}.</p>
       <ol className="mt-6 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
         {CLAIMS.map((c) => {
           const s = statusOfClaim(c.id)
